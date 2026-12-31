@@ -1,0 +1,30 @@
+# Secrets and personal data: never in this repo
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.token
+secrets/
+credentials*
+passwords*
+*password*
+
+# Documents and scans
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.csv
+*.xlsx
+private/
+personal/
+bank/
+taxes/
+receipts/
+
+# Junk
+.DS_Store
+*.log
+tmp/
